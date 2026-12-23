@@ -1,0 +1,6 @@
+{
+  "name": "NIGHTLIFE",
+  "description": "The GCC's premier venue-booking platform for nightclubs, lounges, bars, sports venues, VIP tables, and private events with transparent pricing and instant confirmation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
